@@ -7,6 +7,7 @@ import { join } from "node:path";
 // The winning line, picked from 10 compared variants (see ai-therapist-variants.md).
 // A deadpan reversal of a clinical term: the patient is not the fraud —
 // the fraud is outperforming them. The punchline is itself a diagnosis.
+// Written with no trailing newline: the gate counts the line exactly as is.
 const DIAGNOSIS =
   "Diagnosis: you don't have impostor syndrome. " +
   "The impostor is doing a better job than you.";
